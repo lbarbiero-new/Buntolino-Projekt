@@ -94,9 +94,9 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 | # | User action (input) | Sensor / component | System response (output) |
 |---|---------------------|--------------------|--------------------------|
-| 1 | [Presses switch on button] | [Rocker switch] | [switches on the game] |
-| 2 | [Presses the blue start button (dual button)] | [red and blue button] | [the game is able to be run now] |
-| 3 | [Presses one arcade button according to the light colours] | [arcade button] | [The screen shows "RICHTIG" or "FALSCH"] |
+| 1 | Presses switch on button | Rocker switch | switches on the game |
+| 2 | Presses the blue start button (dual button) | red and blue button | the game is able to be run now |
+| 3 | Presses one arcade button according to the light colours | arcade button | The screen shows "RICHTIG" or "FALSCH" |
 
 <!-- Optional but recommended: a state diagram of your program.
      GitHub renders Mermaid diagrams directly – edit the one below. -->
