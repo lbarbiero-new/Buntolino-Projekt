@@ -189,7 +189,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | Roof | | 1 | PLA | 300x150x4 mm | No |
 
 
-**Source files:** [`3d-models/source/`](3d-models/source/) – [Fusion 360]  
+**Source files:** [[Fusion 360]  
 
 ![Render of the enclosure](docs/assets/images/enclosure-render.png)
 
