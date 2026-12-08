@@ -181,17 +181,23 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
      and list the print settings so others get the same result.
      If you did not print anything, describe your enclosure instead and delete the table. -->
 
+## 2. Laser cut parts
+
 | Part | File | Qty | Material | dimensions | Supports |
-|------|------|-----|----------|--------|----------|
-| Case bottom |  | 1 | PLA | 300x80x4 mm | No |
-| Side wall 1 |  | 2 | PLA | 150x80x4 mm | no |
-| Side wall 2 |  | 2 | PLA | 300x88x4 mm | No |
-| Roof | | 1 | PLA | 300x150x4 mm | No |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| Case bottom | [PDF](lasercutparts/Platte_3_300x80mm_Laser_1zu1%20(1).pdf) | 1 | PLA | 300x80x4 mm | No |
+| Side wall 1 | [PDF](lasercutparts/Platte_1_150x80mm_Laser_1zu1%20(1).pdf) | 2 | PLA | 150x80x4 mm | no |
+| Side wall 2 | [PDF](lasercutparts/Platte_2_300x88mm_Laser_1zu1_neu%20(1).pdf) | 2 | PLA | 300x88x4 mm | No |
+| Roof | [PDF](lasercutparts/Platte_4_300x150mm_Laser_1zu1%20(1).pdf) | 1 | PLA | 300x150x4 mm | No |
 
+**Source files:** Fusion 360
 
-**Source files:** [[Fusion 360]  
+### Render of the enclosure
 
-![Render of the enclosure](docs/assets/images/enclosure-render.png)
+* [Case bottom (PDF)](lasercutparts/Platte_3_300x80mm_Laser_1zu1%20(1).pdf)
+* [Side wall 1 (PDF)](lasercutparts/Platte_1_150x80mm_Laser_1zu1%20(1).pdf)
+* [Side wall 2 (PDF)](lasercutparts/Platte_2_300x88mm_Laser_1zu1_neu%20(1).pdf)
+* [Roof (PDF)](lasercutparts/Platte_4_300x150mm_Laser_1zu1%20(1).pdf)
 
 ### 3. Assembly
 
