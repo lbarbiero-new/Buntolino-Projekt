@@ -186,7 +186,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | Case bottom |  | 1 | PLA | 300x80x4 mm | No |
 | Side wall 1 |  | 2 | PLA | 150x80x4 mm | no |
 | Side wall 2 |  | 2 | PLA | 300x88x4 mm | No |
-| Roof | | 2 | PLA | 300x150x4 mm | No |
+| Roof | | 1 | PLA | 300x150x4 mm | No |
 
 
 **Source files:** [`3d-models/source/`](3d-models/source/) – [Fusion 360]  
