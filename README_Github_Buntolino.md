@@ -126,7 +126,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | 1 | USB-C power bank | |
 | – | Jumper wires, Qwiic cables | |
 | 1 | Screen I2C | |
-| – | laser cut enclosure | see [laser cut parts](#laser-cut-parts) |
+| – | laser cut enclosure | see [Laser cut parts](#laser-cut-parts) |
 
 ### Software
 
@@ -173,7 +173,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 > ⚠️ [Any pitfalls: e.g. "The button uses the internal pull-up, so it reads 0 when pressed."]
 
-### 2. laser cut Parts
+### 2. Laser cut parts
 
 <!-- If you 3D printed or laser cut ANYTHING, upload:
      - the printable files (.stl / .3mf) in 3d-models/stl/
