@@ -1,0 +1,266 @@
+<!--
+=====================================================================
+  PHYSICAL COMPUTING PROJECT – DOCUMENTATION TEMPLATE
+=====================================================================
+  How to use this template:
+  1. Replace every [placeholder in square brackets] with your own content.
+  2. Delete these instruction comments once you've filled a section.
+     They are invisible on GitHub but still clutter the file.
+  3. Keep the section order – reviewers look for things in the same place.
+  4. Test your docs: could a classmate rebuild your project using ONLY
+     this README and the files in this repo? If not, keep writing.
+  See SUBMISSION_CHECKLIST.md before you hand in.
+=====================================================================
+-->
+
+# [Buntolino]
+
+<!-- One or two sentences: what is it, who is it for, why is it fun/useful?
+     Then a hero image or GIF of the finished project. -->
+
+Buntolino is a tool and a game for 1 player that helps children remember colors by having them press colors in given sequences, stimulating their memory while learning colors at the same time. It was built as part of the *Physical Computing* module at OST.
+
+![Finished project](docs/assets/images/hero.jpg)
+
+▶️ **[Watch the demo video](docs/assets/video/demo.mp4)**
+<!-- Show the project IN USE by real people, 30–90 s. Drag & drop the video into the
+     README editor on github.com, or link YouTube/Vimeo.
+     ⚠️ Do NOT link a school OneDrive/SharePoint folder – outsiders can't open it. -->
+
+**Team:** [Naya Zumstein](https://github.com/naya-zumstein), [Leandro Barbiero](https://github.com/leandro-barbiero), [Lorena Canal](https://github.com/lorena-canal)    
+**Course:** Physical Computing, OST – 1. Semester, 2026
+
+<!-- Optional: offer a second language, e.g. [Deutsche Version](README_DE.md) -->
+
+---
+
+## Table of Contents
+
+1. [Concept](#concept)
+2. [How to Play / How to Use](#how-to-play--how-to-use)
+3. [Key Interactions](#key-interactions)
+4. [Requirements](#requirements)
+5. [How to Build](#how-to-build)
+6. [Code Overview](#code-overview)
+7. [Credits & License](#credits--license)
+8. [Feedback and Questions](#feedback-and-questions)
+
+---
+
+## Concept
+
+<!-- Explain the IDEA, not the technology.
+     - What problem, experience or feeling are you designing for?
+     - Where did the idea come from? (Inspiration, references, existing games)
+     - Who is the target audience and in which context is it used?
+     - What makes it "physical"? Why is it better as an object than an app? -->
+
+**Brief:** "Invent a game or redesign an existing one by developing an interaction that goes beyond the screen."
+
+**Idea:** Lights with different colours appear in different orders and buttons with the same colours have to be clicked in the same order as those lights just lit up.
+
+**Inspiration:** A game for children that is fun and instructive for them.
+
+**Target audience & context:** Children (7 years or younger), intended duration: 3-10 mins
+
+**Motivation:** We had several ideas, but children learning colours and improving their memory capacity was our favourite one.
+
+**Goal of the user/player:** The user has to click the right buttons for the right colours in the right order. The user wins after 4 levels.
+
+<!-- Optional: early sketches or a concept drawing help a lot. -->
+![Concept sketch](docs/assets/images/concept-sketch.jpg)
+
+---
+
+## How to Play / How to Use
+
+<!-- Step-by-step from the user's perspective, from switching it on to the end.
+     Write it so that someone who has never seen the project can use it. -->
+
+1. **Start:** Switch on the on/off switch to on. The diplay now says START.
+2. **Countdown:** Click the small blue Button on the right side below the small red button to start the game.
+3. **Play:** Colours will now be shown from the LED-rings in an order. Press the same order on the big buttons below the lights. The game has up to 4 levels to play.
+4. **Feedback:** If you pressed the right clolour order with the buttons, the screen will show "RICHTIG" (right) and it goes to the next level. If a wrong button was pressed the screen will show "FALSCH" (false) and repeats the same lvel once again. In between the game is loading, the screen will show "LOADING".
+5. **End:** The game ends once you succeeded all 4 levels and it will show on the screen as "ENDE" (end).
+6. **Reset:** If you want to start a new round switch off the on/off switch and than back on.
+
+---
+
+## Key Interactions
+
+<!-- This is the heart of a physical computing project: the mapping between
+     what the HUMAN does (input) and what the OBJECT does (output).
+     List every interaction. Add a short GIF/photo for the most important ones. -->
+
+| # | User action (input) | Sensor / component | System response (output) |
+|---|---------------------|--------------------|--------------------------|
+| 1 | [Presses switch on button] | [Rocker switch] | [switches on the game] |
+| 2 | [Presses the blue start button (dual button)] | [red and blue button] | [the game is able to be run now] |
+| 3 | [Presses one arcade button according to the light colours] | [arcade button] | [The screen shows "RICHTIG" or "FALSCH"] |
+
+<!-- Optional but recommended: a state diagram of your program.
+     GitHub renders Mermaid diagrams directly – edit the one below. -->
+
+**Design decisions:** Since the game is for children, we wanted to have colours and animations for outputs. We added text, for older people as well. The entire code is already pretty complicated and long and having sound as well would have been too much for us.
+
+<!-- Project-specific content: if your project has content beyond the hardware
+     (word lists, quiz questions, songs/melodies, levels, card decks…), add a
+     section here explaining where it lives and how to change or extend it. -->
+
+---
+
+## Requirements
+
+### Hardware
+
+<!-- Full bill of materials. Be specific (exact model, not just "a sensor"),
+     add a link where to buy it. A copy is in hardware/BOM.csv. -->
+
+| Qty | Component | Notes / Link |
+|-----|-----------|--------------|
+| 2 | Arduino Nano ESP32 |  |
+| 5 | Soldered Smart LED | [https://www.berrybase.ch/soldered-smart-led-ws2812b-ring7-7x-rgb-einzeln-adressierbar-neopixel-5v-oe23mm] |
+| 5 | Arcade button 30mm (different lights) | [https://www.berrybase.ch/detail/019234a4ff1470b7957829b59cd38885] |
+| 1 | Dual button |  |
+| 1 | rocker switch, 1-pole, black, ON-OFF, IO labelling | [https://www.berrybase.ch/en/rocker-switch-1-pole-black-on-off-io-labelling] |
+| 1 | USB-C power bank | |
+| – | Jumper wires, Qwiic cables | |
+| 1 | Screen I2C | |
+| – | laser cut enclosure | see [laser cut parts](#laser-cut-parts) |
+
+### Software
+
+- [MicroPython firmware for Arduino Nano ESP32 – version x.y](https://micropython.org/download/)
+- [Arduino MicroPython Installer](https://labs.arduino.cc/en/labs/micropython-installer) (to flash the firmware)
+- [Visual Studio Code](https://code.visualstudio.com/) with the [MicroPython for Arduino](https://github.com/ost-micropython-extension/micropython-for-arduino) extension (to upload code and install libraries)
+
+### Libraries
+
+<!-- Every library your code imports that isn't built in. Say where to get it
+     and which version you used. If you copied it into src/lib, say so. -->
+
+| Library | Purpose | Source |
+|---------|---------|--------|
+| `modulino` | Modulino sensors | [arduino/arduino-modulino-mpy](https://github.com/arduino/arduino-modulino-mpy) |
+| `[lcd_i2c.py]` | LCD driver | included in `src/lib/` |
+| `network`, `machine`, `time` | WiFi, pins, timing | built into MicroPython |
+
+---
+
+## How to Build
+
+<!-- Imagine a classmate with your parts on the table. Guide them through
+     building it, in order, with photos. Number the steps. -->
+
+### 1. Wiring
+
+<!-- A wiring diagram is REQUIRED. Fritzing, Cirkit Designer, Wokwi, or a clean
+     hand drawing are all fine. Put the source file in hardware/wiring/.
+     Also add a pin table – it's the quickest reference. -->
+
+![Wiring diagram](hardware/wiring/wiring-diagram.png)
+
+| Component | Component pin | Board pin |
+|-----------|---------------|-----------|
+| Green button | Signal | G0 |
+| Blue button | Signal | G2 |
+| Red button | Signal | G3 |
+| Yellow button | Signal | G1 |
+| White button | Signal | G4 |
+| Screen I2C | J1 | G2 |
+| Dual button | M5 | G4 |
+| Soldered Smart LED | - | G0 |
+
+> ⚠️ [Any pitfalls: e.g. "The button uses the internal pull-up, so it reads 0 when pressed."]
+
+### 2. laser cut Parts
+
+<!-- If you 3D printed or laser cut ANYTHING, upload:
+     - the printable files (.stl / .3mf) in 3d-models/stl/
+     - the editable source (.f3d, .step, .blend, Tinkercad link, …) in 3d-models/source/
+     and list the print settings so others get the same result.
+     If you did not print anything, describe your enclosure instead and delete the table. -->
+
+| Part | File | Qty | Material | dimensions | Supports |
+|------|------|-----|----------|--------|----------|
+| Case bottom |  | 1 | PLA | 300x80x4 mm | No |
+| Side wall 1 |  | 2 | PLA | 150x80x4 mm | no |
+| Side wall 2 |  | 2 | PLA | 300x88x4 mm | No |
+| Roof | | 2 | PLA | 300x150x4 mm | No |
+
+
+**Source files:** [`3d-models/source/`](3d-models/source/) – [Fusion 360]  
+
+![Render of the enclosure](docs/assets/images/enclosure-render.png)
+
+### 3. Assembly
+
+1. Laser cut all parts.
+2. Clean them.
+3. Colour them how you see fit.
+4. Glue them together like a puzzle.
+5. The roof is not glued together with the entire case.
+
+
+### 4. Uploading the Code
+
+<!-- Several boards (e.g. a controller + a receiver talking over ESP-NOW)?
+     Put each one's code in its own folder (src/controller/, src/receiver/),
+     write the upload steps per board, and say how to find/set MAC addresses. -->
+
+1. Flash MicroPython onto the board using the **Arduino MicroPython Installer** ([install guide](https://docs.arduino.cc/micropython/first-steps/install-guide/)).
+2. Open this repository in **VS Code** and connect the board via USB.
+3. Install the libraries in the extension's **Manage Libraries** view: search the Arduino package index (e.g. `modulino`), or install from GitHub by URL (e.g. `github:arduino/arduino-modulino-mpy`).
+4. Upload everything from [`src/`](src/) (including the `lib/` folder) to the board using the extension's **Board File System** view.
+5. *(Optional)* Copy `src/secrets_example.py` to `secrets.py`, enter your WiFi credentials and upload it too.
+6. Reset the board – `main.py` runs automatically.
+
+> 💡 While developing, use **Mount Folder** to make `src/` available on the board without uploading, and **Run current file** to test a script.
+
+
+
+| Setting | File | Default | Description |
+|---------|------|---------|-------------|
+| `ROUND_TIME` | `src/config.py` | `60` | Length of a round in seconds |
+| `BUTTON_PIN` | `src/config.py` | `2` | GPIO of the start button |
+
+---
+
+## Code Overview
+
+<!-- Help others understand (and modify) your code. Briefly describe each file
+     and the overall program flow.
+     Don't paste your whole program into the README – link to the files instead.
+     A short snippet (≤ 15 lines) to explain a tricky part is fine. -->
+
+```
+├── a1_main.py            # Entry point: setup + main loop / state machine
+└── a2_buttons.py          # Loop for buttons
+
+```
+
+**Program flow:** [Describe in a few sentences: what happens on start-up, how the main loop works, how input is read (polling, interrupts, async), how states change.]
+
+### How it works
+
+<!-- Explain the role of each key component and how the parts talk to each other.
+     One short paragraph per component. -->
+
+- **[I2C]:** To import the screen
+- **[LCD]:** is the class contained therein, which provides ready-to-use commands (such as displaying text or clearing the screen), so that one does not have to program the complex I2C signals for the display manually.
+- **[neopixel]:** To import the LED-lights
+- **[random]:** To randomize the colour order of the lights.
+
+---
+
+## Credits & License
+
+- Thanks to [ … ]
+
+This project is licensed under the [MIT License](LICENSE). <!-- or choose another: https://choosealicense.com -->
+
+---
+
+## Feedback and Questions
+
+Thank you for using our guide.
