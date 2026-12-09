@@ -68,8 +68,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 **Goal of the user/player:** The user has to click the right buttons for the right colours in the right order. The user wins after 4 levels.
 
 <!-- Optional: early sketches or a concept drawing help a lot. -->
-![Concept sketch](docs/assets/images/concept-sketch.jpg)
-
+![Concept Sketch](concept%20sketch/concept_picture.jpeg)
 ---
 
 ## How to Play / How to Use
