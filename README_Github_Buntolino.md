@@ -125,7 +125,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | 1 | USB-C power bank | |
 | – | Jumper wires, Qwiic cables | |
 | 1 | Screen I2C | |
-| – | laser cut enclosure | see [Laser cut parts](#laser-cut-parts) |
+| – | laser cut enclosure | see Laser cut parts |
 
 ### Software
 
