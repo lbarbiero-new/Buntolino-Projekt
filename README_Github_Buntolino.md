@@ -186,7 +186,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 4. Glue them together like a puzzle.
 5. The roof is not glued together with the entire case.
 
-HERE LINK TO GUIDE
+![Buntolino Build Guide](guide%20picture/buntolino_buildguide.jpeg)
 
 ## 4. Uploading the Code
 
