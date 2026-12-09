@@ -235,7 +235,6 @@ micropython codes/
 - **LED rings & level shifter (`neopixel` & `level_shift`):** Uses a `neopixel` strip of `35` LEDs (`5` rings of `7` LEDs each on pin `D5`) powered/shifted through pin `D4` (`level_shift`). Each ring represents one of the five colors with dim idle (`off`) and bright active (`on`) states to show the sequence step by step.
 
 - **I2C LCD display (`I2C`, `LCD` & `SpielDisplay1602`):** Communicates over I2C (`sda=D9`, `scl=D8`, address `0x27`) using `LCD` and the `SpielDisplay1602` helper class. It defines custom pixel icons (such as smiley, sad face, heart, check, cross, star, trophy, and point) and shows animations for start, prompt, right/wrong feedback, and completion.
-```
 
 ---
 
@@ -248,6 +247,6 @@ This project is licensed under the [MIT License](LICENSE). <!-- or choose anothe
 
 ---
 
-## Feedback and Questions
+##$ Feedback and Questions
 
 Thank you for using our guide.
