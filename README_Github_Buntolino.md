@@ -204,27 +204,24 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 5. The roof is not glued together with the entire case.
 
 
-### 4. Uploading the Code
+## 4. Uploading the Code
 
-<!-- Several boards (e.g. a controller + a receiver talking over ESP-NOW)?
-     Put each one's code in its own folder (src/controller/, src/receiver/),
-     write the upload steps per board, and say how to find/set MAC addresses. -->
+1. Flash MicroPython onto both boards using the **Arduino MicroPython Installer**.
+2. Open this repository in **VS Code** and connect the boards via USB.
+3. Ensure the required MicroPython modules (`lcd_i2c`, `espnow_manager`, and built-in `neopixel`) are available on the boards.
+4. Check the `PEER` MAC addresses in `micropython codes/a1_main.py` and `micropython codes/a2_buttons.py` so both boards address each other properly, and upload the files from `micropython codes/`:
+   - Upload `micropython codes/a1_main.py` to the main board (**COM9**).
+   - Upload `micropython codes/a2_buttons.py` to the button board (**COM11**).
+5. Reset or power-cycle both boards so the scripts start running.
 
-1. Flash MicroPython onto the board using the **Arduino MicroPython Installer** ([install guide](https://docs.arduino.cc/micropython/first-steps/install-guide/)).
-2. Open this repository in **VS Code** and connect the board via USB.
-3. Install the libraries in the extension's **Manage Libraries** view: search the Arduino package index (e.g. `modulino`), or install from GitHub by URL (e.g. `github:arduino/arduino-modulino-mpy`).
-4. Upload everything from [`src/`](src/) (including the `lib/` folder) to the board using the extension's **Board File System** view.
-5. *(Optional)* Copy `src/secrets_example.py` to `secrets.py`, enter your WiFi credentials and upload it too.
-6. Reset the board – `main.py` runs automatically.
+> 💡 While developing, use **Mount Folder** in VS Code to test changes from `micropython codes/` directly and **Run current file** to run a script on the connected board.
 
-> 💡 While developing, use **Mount Folder** to make `src/` available on the board without uploading, and **Run current file** to test a script.
-
-
-
-| Setting | File | Default | Description |
-|---------|------|---------|-------------|
-| `ROUND_TIME` | `src/config.py` | `60` | Length of a round in seconds |
-| `BUTTON_PIN` | `src/config.py` | `2` | GPIO of the start button |
+| Setting / Constant | File | Value / Default | Description |
+| :--- | :--- | :--- | :--- |
+| `PEER` | `micropython codes/a1_main.py` | `"3c 84 27 c3 30 84"` | MAC address of the button board (COM11) |
+| `PEER` | `micropython codes/a2_buttons.py` | `"dc da 0c 3c 12 28"` | MAC address of the main board (COM9) |
+| `max_level` | `micropython codes/a1_main.py` | `4` | Maximum number of levels (`sequence` length is `level + 1`) |
+| `ADDR` | `micropython codes/a1_main.py` | `0x27` | I2C address of the 1602 LCD display (`sda=D9`, `scl=D8`) |
 
 ---
 ## Code
