@@ -27,7 +27,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
      README editor on github.com, or link YouTube/Vimeo.
      ⚠️ Do NOT link a school OneDrive/SharePoint folder – outsiders can't open it. -->
 
-**Team:** [Naya Zumstein](https://github.com/naya-zumstein), [Leandro Barbiero](https://github.com/leandro-barbiero), [Lorena Canal](https://github.com/lorena-canal)    
+**Team:** Naya Zumstein, Leandro Barbiero, Lorena Canal    
 **Course:** Physical Computing, OST – 1. Semester, 2026
 
 <!-- Optional: offer a second language, e.g. [Deutsche Version](README_DE.md) -->
