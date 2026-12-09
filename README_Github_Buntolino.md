@@ -247,6 +247,6 @@ This project is licensed under the [MIT License](LICENSE). <!-- or choose anothe
 
 ---
 
-##$ Feedback and Questions
+## Feedback and Questions
 
 Thank you for using our guide.
