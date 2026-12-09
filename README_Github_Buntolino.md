@@ -244,13 +244,16 @@ micropython codes/
 
 ### How it works
 
-<!-- Explain the role of each key component and how the parts talk to each other.
-     One short paragraph per component. -->
+- **Main controller (`a1_main.py`):** Runs on the primary board (`COM9`) and controls the game flow from start button (`A2`) and stop button (`A3`) up to `max_level = 4` (with sequence length `level + 1`). It generates random color sequences, plays them on the LEDs, waits for the result from the button board, and updates the level or game-over state.
 
-- **[I2C]:** To import the screen
-- **[LCD]:** is the class contained therein, which provides ready-to-use commands (such as displaying text or clearing the screen), so that one does not have to program the complex I2C signals for the display manually.
-- **[neopixel]:** To import the LED-lights
-- **[random]:** To randomize the colour order of the lights.
+- **Button unit (`a2_buttons.py`):** Runs on the second board (`COM11`) and listens for incoming color sequences via ESP-NOW. It reads the five physical color buttons (`red`, `green`, `blue`, `yellow`, `orange` on `A1`, `D5`, `D8`, `RX`, `A2`), records the player's inputs in order, compares them against the target sequence, and sends `is_correct` back to the main controller.
+
+- **ESP-NOW wireless communication (`ESPNowManager`):** Connects both boards wirelessly using their MAC addresses so the main controller can send the current color sequence as JSON and receive whether the player's guess was right or wrong without wired serial cables between the two boards.
+
+- **LED rings & level shifter (`neopixel` & `level_shift`):** Uses a `neopixel` strip of `35` LEDs (`5` rings of `7` LEDs each on pin `D5`) powered/shifted through pin `D4` (`level_shift`). Each ring represents one of the five colors with dim idle (`off`) and bright active (`on`) states to show the sequence step by step.
+
+- **I2C LCD display (`I2C`, `LCD` & `SpielDisplay1602`):** Communicates over I2C (`sda=D9`, `scl=D8`, address `0x27`) using `LCD` and the `SpielDisplay1602` helper class. It defines custom pixel icons (such as smiley, sad face, heart, check, cross, star, trophy, and point) and shows animations for start, prompt, right/wrong feedback, and completion.
+```
 
 ---
 
