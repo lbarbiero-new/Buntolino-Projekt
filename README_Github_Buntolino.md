@@ -87,25 +87,19 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 ## Key Interactions
 
-<!-- This is the heart of a physical computing project: the mapping between
-     what the HUMAN does (input) and what the OBJECT does (output).
-     List every interaction. Add a short GIF/photo for the most important ones. -->
-
 | # | User action (input) | Sensor / component | System response (output) |
-|---|---------------------|--------------------|--------------------------|
-| 1 | Presses switch on button | Rocker switch | switches on the game |
-| 2 | Presses the blue start button (dual button) | dual button | the game is able to be run now |
-| 3 | Presses one arcade button according to the light colours | arcade button | The screen shows "RICHTIG" or "FALSCH" |
+| :- | :--- | :--- | :--- |
+| 1 | Powers on the boards (`COM9` and `COM11`) | Power / ESP-NOW (`ESPNowManager`, `level_shift` on `D4`) | Initializes NeoPixel rings (`D5`), I2C LCD (`0x27`), and ESP-NOW link; waits for start button |
+| 2 | Presses the start button (`button_start` on `A2`) | Dual button (`A2`) | Resets to Level 1, plays `show_start()`, generates a color sequence (`level + 1`), lights up the NeoPixel rings, and sends the sequence via ESP-NOW |
+| 3 | Presses the 5 color buttons (`red`, `green`, `blue`, `yellow`, `orange`) in sequence | Color buttons (`A1`, `D5`, `D8`, `RX`, `A2` on `a2_buttons.py`) | Records the player's sequence, compares it with the target sequence, and sends `{"is_correct": true/false}` back to `a1_main.py` |
+| 4 | Completes a level or makes a mistake | LCD display (`SpielDisplay1602` on `I2C` `D9`/`D8`) & NeoPixels | Shows `"RICHTIG"` animation and advances level (up to `max_level = 4`, then `"ENDE"`), or shows `"FALSCH"` animation and retries the level |
+| 5 | Presses the stop button (`button_stop` on `A3`) | Dual button (`A3`) | Exits the current level loop early and returns to waiting for the start button |
 
-<!-- Optional but recommended: a state diagram of your program.
-     GitHub renders Mermaid diagrams directly – edit the one below. -->
-
-**Design decisions:** Since the game is for children, we wanted to have colours and animations for outputs. We added text, for older people as well. The entire code is already pretty complicated and long and having sound as well would have been too much for us.
+**Design decisions:** The game uses bright NeoPixel color rings and custom pixel animations on the 1602 LCD to stay playful and easy to understand for young children, while keeping clear text labels (`START`, `RICHTIG`, `FALSCH`, `ENDE`, `Klick die Farben`) for older players and helpers. Because the dual-board ESP-NOW setup, LED animations, and LCD states already make the codebase substantial, audio output was left out to keep complexity manageable.
 
 <!-- Project-specific content: if your project has content beyond the hardware
      (word lists, quiz questions, songs/melodies, levels, card decks…), add a
      section here explaining where it lives and how to change or extend it. -->
-
 ---
 
 ## Requirements
