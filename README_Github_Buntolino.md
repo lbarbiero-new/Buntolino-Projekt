@@ -230,6 +230,10 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | `BUTTON_PIN` | `src/config.py` | `2` | GPIO of the start button |
 
 ---
+## Code
+
+- [Main (`a1_main.py`)](micropython%20codes/a1_main.py)
+- [Buttons (`a2_buttons.py`)](micropython%20codes/a2_buttons.py)
 
 ## Code Overview
 
