@@ -20,7 +20,7 @@
 
 Buntolino is a tool and a game for 1 player that helps children remember colors by having them press colors in given sequences, stimulating their memory while learning colors at the same time. It was built as part of the *Physical Computing* module at OST.
 
-![Finished project](docs/assets/images/hero.jpg)
+![Finished project](Buntolino%20photo/Buntolino_photo.jpeg)
 
 ▶️ **[Watch the demo video](docs/assets/video/demo.mp4)**
 <!-- Show the project IN USE by real people, 30–90 s. Drag & drop the video into the
