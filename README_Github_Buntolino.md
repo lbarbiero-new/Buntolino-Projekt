@@ -234,15 +234,10 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 ## Code Overview
 
-<!-- Help others understand (and modify) your code. Briefly describe each file
-     and the overall program flow.
-     Don't paste your whole program into the README – link to the files instead.
-     A short snippet (≤ 15 lines) to explain a tricky part is fine. -->
-
-```
-├── a1_main.py            # Entry point: setup + main loop / state machine
-└── a2_buttons.py          # Loop for buttons
-
+```text
+micropython codes/
+├── a1_main.py      # Main controller (COM9): NeoPixel sequences, I2C LCD display & ESP-NOW sender
+└── a2_buttons.py   # Button unit (COM11): reads 5 color buttons & sends guess result via ESP-NOW
 ```
 
 **Program flow:** [Describe in a few sentences: what happens on start-up, how the main loop works, how input is read (polling, interrupts, async), how states change.]
