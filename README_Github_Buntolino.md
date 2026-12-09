@@ -127,17 +127,14 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 - [Arduino MicroPython Installer](https://labs.arduino.cc/en/labs/micropython-installer) (to flash the firmware)
 - [Visual Studio Code](https://code.visualstudio.com/) with the [MicroPython for Arduino](https://github.com/ost-micropython-extension/micropython-for-arduino) extension (to upload code and install libraries)
 
-### Libraries
-
-<!-- Every library your code imports that isn't built in. Say where to get it
-     and which version you used. If you copied it into src/lib, say so. -->
+## Libraries
 
 | Library | Purpose | Source |
-|---------|---------|--------|
-| `modulino` | Modulino sensors | [arduino/arduino-modulino-mpy](https://github.com/arduino/arduino-modulino-mpy) |
-| `[lcd_i2c.py]` | LCD driver | included in `src/lib/` |
-| `network`, `machine`, `time` | WiFi, pins, timing | built into MicroPython |
-
+| :--- | :--- | :--- |
+| `espnow_manager` (`ESPNowManager`) | Wireless communication between main and button board via ESP-NOW | Project helper / local module |
+| `lcd_i2c` (`LCD`) | I2C LCD display driver for the 1602 screen (`0x27`) | Project helper / local module |
+| `neopixel` | Control of the 35 addressable NeoPixel LEDs across 5 rings | Built into MicroPython |
+| `machine`, `time`, `random`, `json` | GPIO pins, I2C bus, millisecond delays, random color sequences, JSON payloads | MicroPython standard / built-in modules |
 ---
 
 ## How to Build
