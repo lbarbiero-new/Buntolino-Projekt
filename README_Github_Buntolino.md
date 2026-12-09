@@ -171,9 +171,6 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 | Soldered Smart LED | - | G0 |
 
 > ⚠️ [Any pitfalls: e.g. "The button uses the internal pull-up, so it reads 0 when pressed."]
-
-### 2. Laser cut parts
-
 <!-- If you 3D printed or laser cut ANYTHING, upload:
      - the printable files (.stl / .3mf) in 3d-models/stl/
      - the editable source (.f3d, .step, .blend, Tinkercad link, …) in 3d-models/source/
