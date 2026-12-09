@@ -144,29 +144,21 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 ### 1. Wiring
 
-<!-- A wiring diagram is REQUIRED. Fritzing, Cirkit Designer, Wokwi, or a clean
-     hand drawing are all fine. Put the source file in hardware/wiring/.
-     Also add a pin table – it's the quickest reference. -->
-
-![Wiring diagram](hardware/wiring/wiring-diagram.png)
-
 | Component | Component pin | Board pin |
-|-----------|---------------|-----------|
-| Green button | Signal | G0 |
-| Blue button | Signal | G2 |
-| Red button | Signal | G3 |
-| Yellow button | Signal | G1 |
-| White button | Signal | G4 |
-| Screen I2C | J1 | G2 |
-| Dual button | M5 | G4 |
-| Soldered Smart LED | - | G0 |
+| :--- | :--- | :--- |
+| Screen I2C (`0x27`) | SDA | `D9` (COM9) |
+| Screen I2C (`0x27`) | SCL | `D8` (COM9) |
+| Dual button (Start) | Signal | `A2` (COM9) |
+| Dual button (Stop) | Signal | `A3` (COM9) |
+| NeoPixel strip (35 LEDs / 5 rings) | Data | `D5` (COM9) |
+| Level shifter | Signal / Enable | `D4` (COM9) |
+| Red button | Signal | `A1` (COM11) |
+| Green button | Signal | `D5` (COM11) |
+| Blue button | Signal | `D8` (COM11) |
+| Yellow button | Signal | `RX` (COM11) |
+| Orange button | Signal | `A2` (COM11) |
 
-> ⚠️ [Any pitfalls: e.g. "The button uses the internal pull-up, so it reads 0 when pressed."]
-<!-- If you 3D printed or laser cut ANYTHING, upload:
-     - the printable files (.stl / .3mf) in 3d-models/stl/
-     - the editable source (.f3d, .step, .blend, Tinkercad link, …) in 3d-models/source/
-     and list the print settings so others get the same result.
-     If you did not print anything, describe your enclosure instead and delete the table. -->
+> ⚠️ All buttons use internal pull-up resistors (`Pin.PULL_UP`), so a pressed button reads `0`. Both boards communicate wirelessly via ESP-NOW using their configured `PEER` MAC addresses (`a1_main.py` on `COM9`, `a2_buttons.py` on `COM11`).[cite: 5, 6, 14]
 
 ## 2. Laser cut parts
 
