@@ -239,7 +239,8 @@ micropython codes/
 
 ## Credits & License
 
-- Thanks to [ … ]
+- Thanks to Simon Ott with helping lasering the case and helping in general in the project.
+- Thanks to Leandro, Lorena, Naya for making this project.
 
 This project is licensed under the [MIT License](LICENSE). <!-- or choose another: https://choosealicense.com -->
 
