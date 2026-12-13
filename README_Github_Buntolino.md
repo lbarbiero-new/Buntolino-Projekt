@@ -22,7 +22,7 @@ Buntolino is a tool and a game for 1 player that helps children remember colors 
 
 ![Finished project](Buntolino%20photo/IMG_6160.jpeg)
 
-▶️ **[Watch the demo video](docs/assets/video/demo.mp4)**
+▶️ **[Watch the demo video](https://youtu.be/2z4bHZu8iNE)**
 <!-- Show the project IN USE by real people, 30–90 s. Drag & drop the video into the
      README editor on github.com, or link YouTube/Vimeo.
      ⚠️ Do NOT link a school OneDrive/SharePoint folder – outsiders can't open it. -->
